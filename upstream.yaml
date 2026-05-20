@@ -1,0 +1,14 @@
+schema_version: "vyges-upstream-v1"
+upstream:
+  type: "standalone"
+  repo: https://github.com/chipfoundry/CF_TMR32
+  branch: main
+  commit: 23debb19cbdff77d1c8283ede3e0c458dd5eaf61
+  extracted_at: "2026-05-20T21:40:39Z"
+license:
+  spdx: Apache-2.0
+  file: LICENSE
+metadata_locked: false
+notes: |
+  ChipFoundry is the successor org to Efabless. CF_TMR32 (Original Copyright 2024 Efabless Corp.)
+  is now maintained by ChipFoundry.
